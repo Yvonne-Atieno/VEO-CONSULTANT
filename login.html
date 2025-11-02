@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | VEO Consultancy</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const loginForm = document.querySelector('.login-form');
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = document.getElementById('email').value;
+                    const password = document.getElementById('password').value;
+                    
+                    if (email && password) {
+                        alert('Login successful! Welcome to VEO Consultancy.\n\nEmail: ' + email + '\n\nYou can now access your account to:\n- View and manage your policies\n- Track your claims status\n- Download policy documents\n- Make premium payments');
+                        // In a real application, this would submit to a server
+                        window.location.href = 'index.html';
+                    }
+                });
+            }
+        });
+    </script>
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <a href="tel:+254723735181">Call: +254 723 735 181</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-circle"></div>
+                <div class="logo-text">
+                    <h1>VEO CONSULTANCY</h1>
+                </div>
+            </a>
+            <!-- hamburger toggle for small screens -->
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="individual-retirement.html">Individual Retirement</a></li>
+                <li><a href="corporate-solution.html">Corporate Solution</a></li>
+                <li><a href="investment-shares.html">Investment & Shares</a></li>
+                <li class="dropdown">
+                    <a href="#more">More Insurance</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="marine.html">Marine</a></li>
+                        <li><a href="domestic-package.html">Domestic Package</a></li>
+                        <li><a href="life-insurance.html">Life Insurance</a></li>
+                        <li><a href="personal-accident.html">Personal Accident</a></li>
+                        <li><a href="wiba-insurance.html">WIBA Insurance</a></li>
+                        <li><a href="sme-corporate.html">SME And Corporate</a></li>
+                    </ul>
+                </li>
+                <li><a href="claim-center.html">Claim Center</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Login to Your Account</h1>
+        <p>Access your insurance policy, view claims, and manage your account</p>
+    </section>
+
+    <div class="container">
+        <div class="content">
+            <div class="login-container">
+                <div class="login-form-wrapper">
+                    <h2>Sign In</h2>
+                    <form class="login-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="remember">
+                                <span>Remember me</span>
+                            </label>
+                            <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-login">Login</button>
+                    </form>
+                    <div class="login-footer">
+                        <p>Don't have an account? <a href="register.html">Sign Up</a></p>
+                    </div>
+                </div>
+
+                <div class="login-benefits">
+                    <h3>Why Login?</h3>
+                    <ul class="benefits-list">
+                        <li>✓ View and manage your policies</li>
+                        <li>✓ Track your claims status</li>
+                        <li>✓ Download policy documents</li>
+                        <li>✓ Update your profile information</li>
+                        <li>✓ Make premium payments online</li>
+                        <li>✓ Access exclusive member benefits</li>
+                    </ul>
+                    <div class="help-section">
+                        <h4>Need Help?</h4>
+                        <p>Call us at <a href="tel:+254723735181">+254 723 735 181</a></p>
+                        <p>Or email us at <a href="mailto:support@veoconsultancy.com">support@veoconsultancy.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About VEO Consultancy</h3>
+                <p>Established in 2019, we are your insurance expert committed to providing peace of mind to all kinds of borrowers by helping them obtain and manage insurance.</p>
+                <p>+254 723 735 181</p>
+            </div>
+            <div class="footer-section">
+                <h3>Insurance</h3>
+                <ul>
+                    <li><a href="individual-retirement.html">Individual Retirement</a></li>
+                    <li><a href="corporate-solution.html">Corporate Solution</a></li>
+                    <li><a href="investment-shares.html">Investment & Shares</a></li>
+                    <li><a href="marine.html">Marine</a></li>
+                    <li><a href="domestic-package.html">Domestic Package</a></li>
+                    <li><a href="life-insurance.html">Life Insurance</a></li>
+                    <li><a href="personal-accident.html">Personal Accident</a></li>
+                    <li><a href="wiba-insurance.html">WIBA Insurance</a></li>
+                    <li><a href="sme-corporate.html">SME And Corporate</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="claim-center.html">Claims</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Social</h3>
+                <ul>
+                    <li><a href="#facebook">Facebook</a></li>
+                    <li><a href="#twitter">Twitter</a></li>
+                    <li><a href="#linkedin">LinkedIn</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2025. VEO Consultancy. All Rights Reserved.</p>
+            <p><a href="sitemap.html">Site Map</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+

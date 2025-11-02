@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | VEO Consultancy</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.querySelector('.contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value;
+                    const email = document.getElementById('email').value;
+                    const phone = document.getElementById('phone').value;
+                    const subject = document.getElementById('subject').value;
+                    const message = document.getElementById('message').value;
+                    
+                    if (name && email && phone && subject && message) {
+                        alert('Thank you for contacting VEO Consultancy!\n\nYour message has been received.\n\nName: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nSubject: ' + subject + '\n\nWe will respond to your inquiry within 24 hours.\n\nOur team will contact you at: ' + phone + ' or ' + email);
+                        contactForm.reset();
+                    }
+                });
+            }
+        });
+    </script>
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <a href="tel:+254723735181">Call: +254 723 735 181</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-circle"></div>
+                <div class="logo-text">
+                    <h1>VEO CONSULTANCY</h1>
+                </div>
+            </a>
+            <!-- hamburger toggle for small screens -->
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="individual-retirement.html">Individual Retirement</a></li>
+                <li><a href="corporate-solution.html">Corporate Solution</a></li>
+                <li><a href="investment-shares.html">Investment & Shares</a></li>
+                <li class="dropdown">
+                    <a href="#more">More Insurance</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="marine.html">Marine</a></li>
+                        <li><a href="domestic-package.html">Domestic Package</a></li>
+                        <li><a href="life-insurance.html">Life Insurance</a></li>
+                        <li><a href="personal-accident.html">Personal Accident</a></li>
+                        <li><a href="wiba-insurance.html">WIBA Insurance</a></li>
+                        <li><a href="sme-corporate.html">SME And Corporate</a></li>
+                    </ul>
+                </li>
+                <li><a href="claim-center.html">Claim Center</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Contact Us</h1>
+        <p>Get in touch with VEO Consultancy - We're here to help you with all your insurance needs</p>
+    </section>
+
+    <div class="container contact-page">
+        <div class="content">
+            <h2>Get In Touch</h2>
+            <p>Whether you have questions about our services, need assistance with a claim, or want to learn more about how we can help protect what matters most to you, our team is ready to assist you.</p>
+
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <h3>📞 Phone</h3>
+                    <p><a href="tel:+254723735181">+254 723 735 181</a></p>
+                    <p>Available 24/7 for emergency assistance</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <h3>✉️ Email</h3>
+                    <p><a href="mailto:info@veoconsultancy.com">info@veoconsultancy.com</a></p>
+                    <p>We respond within 24 hours</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <h3>📍 Address</h3>
+                    <p>VEO Consultancy</p>
+                    <p>Nairobi, Kenya</p>
+                    <p>By appointment only</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <h3>🕒 Office Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                    <p>Saturday: 9:00 AM - 1:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h3>Send Us a Message</h3>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+254 123 456 789" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="individual-retirement">Individual Retirement</option>
+                            <option value="corporate-solution">Corporate Solution</option>
+                            <option value="investment-shares">Investment & Shares</option>
+                            <option value="marine">Marine Insurance</option>
+                            <option value="domestic-package">Domestic Package</option>
+                            <option value="life-insurance">Life Insurance</option>
+                            <option value="personal-accident">Personal Accident</option>
+                            <option value="wiba-insurance">WIBA Insurance</option>
+                            <option value="sme-corporate">SME And Corporate</option>
+                            <option value="claims">Claims</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="cta-box">
+                <h2>Need Immediate Assistance?</h2>
+                <p>Call us now for urgent insurance needs</p>
+                <a href="tel:+254723735181" class="btn">Call +254 723 735 181</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About VEO Consultancy</h3>
+                <p>Established in 2019, we are your insurance expert committed to providing peace of mind to all kinds of borrowers by helping them obtain and manage insurance.</p>
+                <p>+254 723 735 181</p>
+            </div>
+            <div class="footer-section">
+                <h3>Insurance</h3>
+                <ul>
+                    <li><a href="individual-retirement.html">Individual Retirement</a></li>
+                    <li><a href="corporate-solution.html">Corporate Solution</a></li>
+                    <li><a href="investment-shares.html">Investment & Shares</a></li>
+                    <li><a href="marine.html">Marine</a></li>
+                    <li><a href="domestic-package.html">Domestic Package</a></li>
+                    <li><a href="life-insurance.html">Life Insurance</a></li>
+                    <li><a href="personal-accident.html">Personal Accident</a></li>
+                    <li><a href="wiba-insurance.html">WIBA Insurance</a></li>
+                    <li><a href="sme-corporate.html">SME And Corporate</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="claim-center.html">Claims</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Social</h3>
+                <ul>
+                    <li><a href="#facebook">Facebook</a></li>
+                    <li><a href="#twitter">Twitter</a></li>
+                    <li><a href="#linkedin">LinkedIn</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2025. VEO Consultancy. All Rights Reserved.</p>
+            <p><a href="sitemap.html">Site Map</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
